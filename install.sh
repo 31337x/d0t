@@ -315,6 +315,7 @@ sudo setcap cap_perfmon=+ep "$(readlink -f "$(command -v btop)")"
 
 log "Removing packages that are no longer needed"
 sudo dnf autoremove -y
+xdg-user-dirs-update 
 
 log "Setup finished for ${TARGET_USER} (${TARGET_HOME}). Rebooting in 15 seconds. Press Ctrl+C to stay on this console."
 sleep 15
