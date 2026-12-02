@@ -124,7 +124,7 @@ log "Installing greetd"
 sudo dnf install -y greetd
 
 log "Installing the desktop environment"
-sudo dnf install -y noctalia-nightly umbriel-nightly noctalia-greeter adw-gtk3-theme papirus-icon-theme-dark
+sudo dnf install -y noctalia-nightly umbriel-nightly luciole-nightly noctalia-greeter xdg-user-dirs adw-gtk3-theme papirus-icon-theme-dark
 
 log "Installing audio components"
 sudo dnf install -y pipewire pipewire-alsa pipewire-pulseaudio pipewire-utils wireplumber
@@ -142,7 +142,7 @@ sudo dnf install -y \
 
 log "Installing applications and utilities"
 sudo dnf install -y \
-  cursor helium-browser-bin kitty yazi helix helix-parsers btop mediainfo bat fzf zoxide starship \
+  cursor helium-browser-bin kitty helix helix-parsers btop mediainfo bat fzf zoxide starship \
   fastfetch git-core tar ripgrep fd-find mpv imv freerdp \
   openfortivpn yt-dlp upower grim slurp ddcutil
 
