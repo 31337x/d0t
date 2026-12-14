@@ -160,7 +160,7 @@ hover_raises = false
 "Mod+Space" = { action = "spawn noctalia msg panel-toggle launcher", repeat = false } # Launcher
 "Mod+Return" = { action = "spawn kitty", repeat = false } # Terminal
 "Mod+B" = { action = "spawn helium-browser-bin", repeat = false } # Web Browser
-"Mod+Y" = { action = "spawn kitty -e yazi", repeat = false } # File Manager
+"Mod+Y" = { action = "spawn luciole", repeat = false } # File Manager
 "Mod+H" = { action = "spawn kitty -e hx", repeat = false } # Text Editor
 "Mod+A" = { action = "spawn kitty --class codex --title Codex --directory /home/r00t -e /home/r00t/.local/bin/codex", repeat = false } # AI Agent
 "Mod+M" = { action = "spawn kitty -e btop", repeat = false } # System Monitor
